@@ -1,5 +1,5 @@
 {
-  "name": "LibreTV 自动源列表（2026-12-30 23:19 UTC 实测）",
+  "name": "LibreTV 自动源列表（2026-12-31 01:28 UTC 实测）",
   "version": 3,
   "sources": [
     {
@@ -183,16 +183,6 @@
       "isAdult": false
     },
     {
-      "name": "非凡",
-      "url": "https://ffzy5.tv/api.php/provide/vod/",
-      "isAdult": false
-    },
-    {
-      "name": "🎬非凡",
-      "url": "https://api.ffzyapi.com/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
       "name": "魔都",
       "url": "https://www.mdzyapi.com/api.php/provide/vod/",
       "isAdult": false
@@ -230,6 +220,11 @@
     {
       "name": "精品X",
       "url": "https://www.jingpinx.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "爱奇艺",
+      "url": "https://iqiyizyapi.com/api.php/provide/vod",
       "isAdult": false
     },
     {
@@ -278,8 +273,8 @@
       "isAdult": false
     },
     {
-      "name": "爱奇艺",
-      "url": "https://iqiyizyapi.com/api.php/provide/vod",
+      "name": "非凡",
+      "url": "https://ffzy5.tv/api.php/provide/vod/",
       "isAdult": false
     },
     {
@@ -298,13 +293,18 @@
       "isAdult": false
     },
     {
+      "name": "🎬非凡",
+      "url": "https://api.ffzyapi.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
       "name": "番号",
       "url": "http://fhapi9.com/api.php/provide/vod/",
       "isAdult": true
     },
     {
-      "name": "-老色逼-",
-      "url": "https://apilsbzy1.com/api.php/provide/vod",
+      "name": "老色X",
+      "url": "https://apilsbzy1.com/api.php/provide/vod/",
       "isAdult": true
     },
     {
@@ -338,6 +338,11 @@
       "isAdult": true
     },
     {
+      "name": "小鸡",
+      "url": "https://api.xiaojizy.live/provide/vod/",
+      "isAdult": true
+    },
+    {
       "name": "黄色仓库",
       "url": "https://hsckzy888.com/api.php/provide/vod",
       "isAdult": true
@@ -346,17 +351,12 @@
       "name": "黄色仓库",
       "url": "https://hsckzy.xyz/api.php/provide/vod",
       "isAdult": true
-    },
-    {
-      "name": "小鸡",
-      "url": "https://api.xiaojizy.live/provide/vod/",
-      "isAdult": true
     }
   ],
   "liveSources": [
     {
       "name": "IPTV 直播（自动镜像·点开即看）",
-      "url": "https://ghproxy.net/https://raw.githubusercontent.com/hthyeah/libretv-sources/main/live.slim.m3u",
+      "url": "https://raw.githubusercontent.com/88renjie88/libretv-sources/refs/heads/main/live.m3u",
       "epg": "http://epg.51zmt.top:8000/e.xml"
     }
   ]
